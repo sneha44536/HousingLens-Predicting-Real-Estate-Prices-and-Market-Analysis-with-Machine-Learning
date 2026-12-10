@@ -1,8 +1,6 @@
 # HousingLens-Predicting-Real-Estate-Prices-with-Machine-Learning
 Housing price prediction with data preprocessing, feature engineering, and machine learning.
 
-
-
 # 🏠 HousingLens: California Housing Price Prediction Using Machine Learning
 
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge\&logo=python\&logoColor=ffdd54)
